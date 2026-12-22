@@ -491,6 +491,332 @@ h3 {
   background: #fff;
 }
 
+.election-card img {
+  object-fit: cover;
+  object-position: top center;
+}
+
+.election-banner {
+  margin: 0;
+  padding: 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 12px 28px rgba(93, 47, 11, 0.1);
+}
+
+.election-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 0;
+  border-radius: 6px;
+}
+
+.election-banner figcaption {
+  margin-top: 0.6rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.election-meta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.election-meta > div {
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.election-meta strong {
+  display: block;
+  color: var(--deep-red);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+}
+
+.election-meta span {
+  font-weight: 700;
+}
+
+.team-core-grid {
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+}
+
+.team-core-grid h3 {
+  margin: 0.55rem 0 0.35rem;
+  color: var(--ink);
+}
+
+.team-core-grid p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+
+.article-header .election-title {
+  max-width: 24ch;
+}
+
+.article .team-exec-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr));
+  gap: 0.75rem;
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+
+.team-exec-grid li {
+  padding: 0.8rem 0.95rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.team-exec-grid strong,
+.team-exec-grid span {
+  display: block;
+}
+
+.team-exec-grid strong {
+  color: var(--deep-red);
+}
+
+.team-exec-grid span {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.election-signoff {
+  margin-top: 1.25rem;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  text-align: center;
+}
+
+.election-quote {
+  margin: 0 0 0.75rem;
+  color: var(--deep-red);
+  font-size: 1.2rem;
+  font-weight: 900;
+}
+
+.election-ribbon {
+  display: inline-block;
+  margin: 0 0 0.9rem;
+  padding: 0.45rem 1.1rem;
+  border-radius: 999px;
+  background: linear-gradient(120deg, var(--deep-red), var(--vermillion));
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.95rem;
+}
+
+.election-signature {
+  margin: 0;
+  color: var(--ink);
+}
+
+.manifesto-head {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.65rem;
+}
+
+.manifesto-head h3 {
+  margin: 0;
+  color: var(--deep-red);
+}
+
+.manifesto-num {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 2.1rem;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 999px;
+  background: var(--deep-red);
+  color: #fff;
+  font-weight: 900;
+}
+
+.manifesto-pillar ul {
+  margin: 0;
+}
+
+.article-nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1.25rem;
+}
+
+.lang-jump,
+.candidate-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  align-items: center;
+}
+
+.lang-jump a,
+.candidate-switch a {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.42rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--deep-red);
+  font-size: 0.9rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.lang-jump a:hover,
+.lang-jump a:focus-visible,
+.candidate-switch a:hover,
+.candidate-switch a:focus-visible {
+  background: #fff2dd;
+  border-color: var(--saffron);
+}
+
+.candidate-switch a.active {
+  background: var(--deep-red);
+  border-color: var(--deep-red);
+  color: #fff;
+}
+
+.bilingual-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 0.9rem;
+}
+
+.lang-card {
+  padding: 1.15rem;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--deep-red);
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 6px 16px rgba(93, 47, 11, 0.06);
+}
+
+.lang-card.hi-card {
+  border-top-color: var(--saffron);
+}
+
+.lang-badge {
+  display: inline-block;
+  margin-bottom: 0.55rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  background: #fff2dd;
+  color: var(--deep-red);
+  font-size: 0.78rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.lang-card h3 {
+  margin: 0.85rem 0 0.35rem;
+  color: var(--deep-red);
+  font-size: 1.05rem;
+}
+
+.lang-card h3:first-of-type {
+  margin-top: 0.2rem;
+}
+
+.lang-card p {
+  margin: 0.45rem 0 0;
+  font-size: 0.98rem;
+}
+
+.lang-card ul {
+  margin: 0.3rem 0 0;
+  padding-left: 1.15rem;
+}
+
+.lang-card li {
+  font-size: 0.98rem;
+  margin-bottom: 0.25rem;
+}
+
+.supporting-banner {
+  margin: 0.65rem 0 0;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+
+.pillars-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-top: 0.9rem;
+}
+
+.pillars-strip > div {
+  padding: 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  text-align: center;
+}
+
+.pillars-strip strong {
+  display: block;
+  color: var(--deep-red);
+  margin-bottom: 0.2rem;
+}
+
+.pillars-strip span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.candidate-card-link {
+  display: inline-block;
+  margin-top: 0.6rem;
+  color: var(--deep-red);
+  font-size: 0.92rem;
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.candidate-card-link:hover,
+.candidate-card-link:focus-visible {
+  text-decoration: underline;
+}
+
+@media (max-width: 760px) {
+  .bilingual-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pillars-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .election-meta {
+    grid-template-columns: 1fr;
+  }
+}
+
 .contact-card strong {
   display: block;
   color: var(--deep-red);
