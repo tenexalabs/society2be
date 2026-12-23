@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Organized vendor and delivery management gate illustration">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff5e3"/>
+      <stop offset="100%" stop-color="#ffe0b5"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <circle cx="150" cy="110" r="56" fill="#ffc247" opacity="0.6"/>
+  <!-- Background towers -->
+  <rect x="90" y="130" width="140" height="250" rx="8" fill="#f7e2c1" stroke="#d9a66b" stroke-width="3"/>
+  <rect x="260" y="90" width="160" height="290" rx="8" fill="#fff8ec" stroke="#d9a66b" stroke-width="3"/>
+  <rect x="640" y="110" width="170" height="270" rx="8" fill="#f7e2c1" stroke="#d9a66b" stroke-width="3"/>
+  <g fill="#1f3a52" opacity="0.32">
+    <rect x="114" y="158" width="26" height="28" rx="3"/><rect x="160" y="158" width="26" height="28" rx="3"/>
+    <rect x="114" y="204" width="26" height="28" rx="3"/><rect x="160" y="204" width="26" height="28" rx="3"/>
+    <rect x="288" y="122" width="32" height="32" rx="3"/><rect x="348" y="122" width="32" height="32" rx="3"/>
+    <rect x="288" y="174" width="32" height="32" rx="3"/><rect x="348" y="174" width="32" height="32" rx="3"/>
+    <rect x="670" y="142" width="32" height="32" rx="3"/><rect x="734" y="142" width="32" height="32" rx="3"/>
+    <rect x="670" y="194" width="32" height="32" rx="3"/><rect x="734" y="194" width="32" height="32" rx="3"/>
+  </g>
+  <!-- Ground & separate lanes -->
+  <rect x="0" y="380" width="960" height="160" fill="#e9e1d4"/>
+  <!-- Delivery bay lane -->
+  <rect x="40" y="395" width="520" height="115" rx="10" fill="#1f3a52" opacity="0.14" stroke="#1f3a52" stroke-width="3" stroke-dasharray="12 8"/>
+  <!-- Pedestrian green lane -->
+  <rect x="600" y="395" width="320" height="115" rx="10" fill="#176b3a" opacity="0.18" stroke="#176b3a" stroke-width="3"/>
+  <!-- Security Gatehouse -->
+  <rect x="400" y="220" width="180" height="175" rx="12" fill="#fff" stroke="#8f1d14" stroke-width="5"/>
+  <path d="M380 226 L490 168 L600 226 Z" fill="#8f1d14"/>
+  <rect x="424" y="254" width="132" height="62" rx="8" fill="#eef6fc" stroke="#1f3a52" stroke-width="3"/>
+  <!-- Guard inside/front with verification tablet -->
+  <circle cx="490" cy="284" r="18" fill="#d9a074"/>
+  <rect x="470" y="266" width="40" height="10" rx="4" fill="#1f3a52"/>
+  <rect x="458" y="302" width="64" height="88" rx="12" fill="#1f3a52"/>
+  <!-- Checkmark badge above gate -->
+  <circle cx="490" cy="198" r="20" fill="#176b3a" stroke="#fff" stroke-width="4"/>
+  <path d="M481 198 l6 6 l12 -13" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Parcel rack -->
+  <rect x="292" y="286" width="90" height="108" rx="6" fill="#fff8ec" stroke="#8f1d14" stroke-width="4"/>
+  <line x1="292" y1="322" x2="382" y2="322" stroke="#8f1d14" stroke-width="4"/>
+  <line x1="292" y1="358" x2="382" y2="358" stroke="#8f1d14" stroke-width="4"/>
+  <rect x="304" y="294" width="30" height="26" rx="3" fill="#ff8a00"/>
+  <rect x="342" y="298" width="28" height="22" rx="3" fill="#ffc247"/>
+  <rect x="308" y="330" width="34" height="26" rx="3" fill="#d9a074"/>
+  <rect x="348" y="334" width="24" height="22" rx="3" fill="#2c6e91"/>
+  <rect x="304" y="364" width="66" height="24" rx="3" fill="#ff8a00"/>
+  <!-- Delivery scooter & rider -->
+  <g transform="translate(80,295)">
+    <circle cx="42" cy="128" r="24" fill="#231815"/><circle cx="42" cy="128" r="10" fill="#ead7bd"/>
+    <circle cx="152" cy="128" r="24" fill="#231815"/><circle cx="152" cy="128" r="10" fill="#ead7bd"/>
+    <path d="M40 124 L78 88 L138 88 L156 124 Z" fill="#ff8a00"/>
+    <rect x="10" y="56" width="54" height="50" rx="6" fill="#8f1d14"/>
+    <circle cx="102" cy="36" r="19" fill="#d9a074"/>
+    <path d="M82 34 Q102 10 124 34 Z" fill="#176b3a"/>
+    <path d="M80 90 Q86 58 106 56 Q124 58 130 92 Z" fill="#176b3a"/>
+  </g>
+  <!-- Verified Family Walking on Separate Lane -->
+  <g transform="translate(650,285)">
+    <circle cx="48" cy="38" r="20" fill="#c6885c"/>
+    <path d="M24 148 L28 70 Q48 62 68 70 L72 148 Z" fill="#8f1d14"/>
+    <circle cx="116" cy="44" r="18" fill="#d9a074"/>
+    <path d="M94 148 L98 74 Q116 66 134 74 L138 148 Z" fill="#2c6e91"/>
+    <circle cx="172" cy="84" r="14" fill="#d9a074"/>
+    <path d="M156 148 L158 106 Q172 100 186 106 L188 148 Z" fill="#ff8a00"/>
+  </g>
+  <!-- Boom barrier open gracefully -->
+  <rect x="572" y="348" width="16" height="48" fill="#231815"/>
+  <rect x="580" y="294" width="130" height="12" rx="6" fill="#ff8a00" transform="rotate(-38 580 350)"/>
+</svg>

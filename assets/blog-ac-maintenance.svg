@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="AC maintenance for lower electricity bills and energy efficiency">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eef6fc"/>
+      <stop offset="100%" stop-color="#fff8ec"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#wall)"/>
+  <circle cx="810" cy="110" r="56" fill="#ffc247" opacity="0.55"/>
+  <!-- Split AC Unit on wall -->
+  <rect x="92" y="96" width="440" height="142" rx="22" fill="#fff" stroke="#1f3a52" stroke-width="5"/>
+  <rect x="118" y="128" width="388" height="12" rx="6" fill="#d6e7f2"/>
+  <rect x="118" y="152" width="388" height="12" rx="6" fill="#d6e7f2"/>
+  <!-- Air louver open -->
+  <rect x="116" y="196" width="392" height="26" rx="8" fill="#1f3a52"/>
+  <rect x="128" y="204" width="368" height="10" rx="5" fill="#7ec4e0"/>
+  <!-- Clean cool airflow ribbons -->
+  <g fill="none" stroke="#2c8eb5" stroke-width="7" stroke-linecap="round" opacity="0.72">
+    <path d="M180 242 Q165 292 210 326 Q245 352 220 396"/>
+    <path d="M300 242 Q285 298 332 330 Q368 354 342 406"/>
+    <path d="M420 242 Q405 290 448 322 Q482 346 462 390"/>
+  </g>
+  <!-- Clean AC filter slide + green check -->
+  <rect x="118" y="392" width="210" height="86" rx="12" fill="#fff" stroke="#176b3a" stroke-width="4"/>
+  <g stroke="#9fd3b4" stroke-width="4">
+    <line x1="142" y1="406" x2="142" y2="464"/><line x1="166" y1="406" x2="166" y2="464"/>
+    <line x1="190" y1="406" x2="190" y2="464"/><line x1="214" y1="406" x2="214" y2="464"/>
+    <line x1="238" y1="406" x2="238" y2="464"/><line x1="262" y1="406" x2="262" y2="464"/>
+    <line x1="130" y1="422" x2="280" y2="422"/><line x1="130" y1="446" x2="280" y2="446"/>
+  </g>
+  <circle cx="316" cy="400" r="22" fill="#176b3a" stroke="#fff" stroke-width="4"/>
+  <path d="M307 400 l7 7 l12 -14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Energy bill dropping chart card -->
+  <rect x="596" y="160" width="300" height="318" rx="20" fill="#fff" stroke="#ff8a00" stroke-width="5"/>
+  <rect x="628" y="192" width="120" height="16" rx="8" fill="#8f1d14"/>
+  <circle cx="842" cy="200" r="24" fill="#ffc247"/>
+  <!-- Lightning bolt icon -->
+  <path d="M846 184 L832 203 H844 L838 218 L854 198 H842 Z" fill="#8f1d14"/>
+  <!-- Decreasing bars showing bill savings -->
+  <line x1="630" y1="418" x2="862" y2="418" stroke="#ead7bd" stroke-width="5" stroke-linecap="round"/>
+  <rect x="642" y="256" width="44" height="162" rx="8" fill="#a12b2b"/>
+  <rect x="700" y="298" width="44" height="120" rx="8" fill="#ff8a00"/>
+  <rect x="758" y="334" width="44" height="84" rx="8" fill="#ffc247"/>
+  <rect x="816" y="366" width="44" height="52" rx="8" fill="#176b3a"/>
+  <!-- Downward savings arrow -->
+  <path d="M664 238 L838 348" fill="none" stroke="#176b3a" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="826,354 848,354 842,334" fill="#176b3a"/>
+  <!-- Floor line -->
+  <rect x="0" y="492" width="960" height="48" fill="#ead7bd"/>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Moving from chaotic WhatsApp chat bubbles to structured society governance">
+  <rect width="960" height="540" fill="#fff8ec"/>
+  <!-- Left panel: Chaotic chat overload -->
+  <rect x="44" y="54" width="400" height="432" rx="22" fill="#fff1ef" stroke="#a12b2b" stroke-width="4"/>
+  <circle cx="244" cy="116" r="28" fill="#a12b2b"/>
+  <line x1="232" y1="104" x2="256" y2="128" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <line x1="256" y1="104" x2="232" y2="128" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <!-- Tangled chat bubbles -->
+  <g opacity="0.92">
+    <rect x="78" y="172" width="190" height="48" rx="18" fill="#fff" stroke="#d9a09a" stroke-width="3"/>
+    <rect x="96" y="190" width="130" height="10" rx="5" fill="#d9a09a"/>
+    <rect x="196" y="210" width="214" height="52" rx="18" fill="#f7d5d1" stroke="#a12b2b" stroke-width="2.5"/>
+    <rect x="216" y="230" width="154" height="10" rx="5" fill="#a12b2b" opacity="0.5"/>
+    <rect x="72" y="256" width="220" height="50" rx="18" fill="#fff" stroke="#d9a09a" stroke-width="3"/>
+    <rect x="92" y="276" width="160" height="10" rx="5" fill="#d9a09a"/>
+    <rect x="150" y="302" width="250" height="54" rx="18" fill="#f7d5d1" stroke="#a12b2b" stroke-width="2.5"/>
+    <rect x="172" y="324" width="180" height="10" rx="5" fill="#a12b2b" opacity="0.5"/>
+    <rect x="86" y="352" width="196" height="46" rx="18" fill="#fff" stroke="#d9a09a" stroke-width="3"/>
+    <rect x="106" y="370" width="136" height="10" rx="5" fill="#d9a09a"/>
+    <rect x="212" y="394" width="192" height="52" rx="18" fill="#f7d5d1" stroke="#a12b2b" stroke-width="2.5"/>
+    <rect x="234" y="414" width="128" height="10" rx="5" fill="#a12b2b" opacity="0.5"/>
+  </g>
+  <!-- Center transition arrow -->
+  <circle cx="480" cy="270" r="38" fill="#ff8a00" stroke="#fff" stroke-width="6"/>
+  <path d="M464 270 H496 M484 256 L498 270 L484 284" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Right panel: Structured tracking board -->
+  <rect x="516" y="54" width="400" height="432" rx="22" fill="#f2faf5" stroke="#176b3a" stroke-width="4"/>
+  <circle cx="716" cy="116" r="28" fill="#176b3a"/>
+  <path d="M704 116 l8 8 l17 -18" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Clean ticket cards -->
+  <g>
+    <rect x="548" y="176" width="336" height="62" rx="12" fill="#fff" stroke="#176b3a" stroke-width="2.5"/>
+    <rect x="566" y="194" width="66" height="24" rx="12" fill="#8f1d14"/>
+    <rect x="648" y="194" width="160" height="10" rx="5" fill="#1f3a52"/>
+    <rect x="648" y="212" width="110" height="8" rx="4" fill="#6f5b52" opacity="0.5"/>
+    <circle cx="854" cy="207" r="14" fill="#176b3a"/>
+    <path d="M848 207 l4 4 l8 -9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="548" y="254" width="336" height="62" rx="12" fill="#fff" stroke="#ff8a00" stroke-width="2.5"/>
+    <rect x="566" y="272" width="66" height="24" rx="12" fill="#ff8a00"/>
+    <rect x="648" y="272" width="168" height="10" rx="5" fill="#1f3a52"/>
+    <rect x="648" y="290" width="96" height="8" rx="4" fill="#6f5b52" opacity="0.5"/>
+    <circle cx="854" cy="285" r="14" fill="#ff8a00"/>
+
+    <rect x="548" y="332" width="336" height="62" rx="12" fill="#fff" stroke="#1f3a52" stroke-width="2.5"/>
+    <rect x="566" y="350" width="66" height="24" rx="12" fill="#1f3a52"/>
+    <rect x="648" y="350" width="150" height="10" rx="5" fill="#1f3a52"/>
+    <rect x="648" y="368" width="124" height="8" rx="4" fill="#6f5b52" opacity="0.5"/>
+    <circle cx="854" cy="363" r="14" fill="#176b3a"/>
+    <path d="M848 363 l4 4 l8 -9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="548" y="410" width="336" height="50" rx="12" fill="#1f3a52"/>
+    <rect x="580" y="430" width="100" height="10" rx="5" fill="#ffc247"/>
+    <rect x="700" y="430" width="150" height="10" rx="5" fill="#fff" opacity="0.8"/>
+  </g>
+</svg>

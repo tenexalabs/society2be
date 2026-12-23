@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="High-rise lift safety, AMC inspection, intercom, and ARD readiness">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff6e6"/>
+      <stop offset="100%" stop-color="#eae0d0"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <!-- Elevator lobby frame -->
+  <rect x="260" y="64" width="380" height="418" rx="18" fill="#1f3a52" stroke="#8f1d14" stroke-width="6"/>
+  <!-- Floor indicator bar above lift -->
+  <rect x="376" y="88" width="148" height="36" rx="10" fill="#0f2233"/>
+  <circle cx="412" cy="106" r="7" fill="#176b3a"/>
+  <polygon points="444,112 454,96 464,112" fill="#ffc247"/>
+  <circle cx="492" cy="106" r="7" fill="#ff8a00"/>
+  <!-- Lift doors -->
+  <rect x="304" y="146" width="142" height="320" rx="6" fill="#dce6ee" stroke="#9ab0c2" stroke-width="3"/>
+  <rect x="454" y="146" width="142" height="320" rx="6" fill="#dce6ee" stroke="#9ab0c2" stroke-width="3"/>
+  <!-- Door safety sensor glowing beams -->
+  <line x1="450" y1="164" x2="450" y2="456" stroke="#176b3a" stroke-width="4" stroke-dasharray="10 8"/>
+  <!-- Lift call button panel -->
+  <rect x="658" y="256" width="44" height="96" rx="10" fill="#fff" stroke="#1f3a52" stroke-width="4"/>
+  <circle cx="680" cy="286" r="10" fill="#ff8a00"/>
+  <circle cx="680" cy="322" r="10" fill="#176b3a"/>
+  <!-- Safety Inspection Technician left side -->
+  <g transform="translate(88,188)">
+    <!-- Hard hat -->
+    <circle cx="72" cy="60" r="28" fill="#d9a074"/>
+    <path d="M40 54 Q72 16 104 54 Z" fill="#ffc247"/>
+    <rect x="34" y="50" width="76" height="10" rx="5" fill="#ff8a00"/>
+    <path d="M24 282 L34 114 Q72 100 110 114 L120 282 Z" fill="#1f3a52"/>
+    <!-- Inspection clipboard with green checks -->
+    <rect x="108" y="124" width="104" height="132" rx="10" fill="#fff" stroke="#8f1d14" stroke-width="4"/>
+    <rect x="136" y="112" width="48" height="20" rx="6" fill="#8f1d14"/>
+    <path d="M126 164 l6 6 l12 -12" fill="none" stroke="#176b3a" stroke-width="4" stroke-linecap="round"/>
+    <rect x="152" y="160" width="46" height="8" rx="4" fill="#1f3a52"/>
+    <path d="M126 196 l6 6 l12 -12" fill="none" stroke="#176b3a" stroke-width="4" stroke-linecap="round"/>
+    <rect x="152" y="192" width="42" height="8" rx="4" fill="#1f3a52"/>
+    <path d="M126 228 l6 6 l12 -12" fill="none" stroke="#176b3a" stroke-width="4" stroke-linecap="round"/>
+    <rect x="152" y="224" width="38" height="8" rx="4" fill="#1f3a52"/>
+  </g>
+  <!-- Right floating safety badges: ARD Battery, Intercom, Verified Shield -->
+  <g transform="translate(740,126)">
+    <!-- Emergency Intercom badge -->
+    <rect x="0" y="0" width="164" height="84" rx="14" fill="#fff" stroke="#ff8a00" stroke-width="4"/>
+    <circle cx="44" cy="42" r="22" fill="#ff8a00"/>
+    <path d="M35 34 Q38 52 54 51" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+    <rect x="78" y="28" width="66" height="10" rx="5" fill="#1f3a52"/>
+    <rect x="78" y="46" width="48" height="8" rx="4" fill="#6f5b52" opacity="0.5"/>
+    <!-- ARD Power backup badge -->
+    <rect x="0" y="106" width="164" height="84" rx="14" fill="#fff" stroke="#1f3a52" stroke-width="4"/>
+    <rect x="24" y="130" width="44" height="34" rx="6" fill="#176b3a"/>
+    <rect x="68" y="140" width="6" height="14" rx="2" fill="#176b3a"/>
+    <path d="M48 134 L38 148 H46 L42 160 L54 146 H46 Z" fill="#fff"/>
+    <rect x="86" y="134" width="60" height="10" rx="5" fill="#1f3a52"/>
+    <rect x="86" y="152" width="44" height="8" rx="4" fill="#176b3a"/>
+    <!-- Safety shield badge -->
+    <rect x="0" y="212" width="164" height="84" rx="14" fill="#176b3a"/>
+    <circle cx="44" cy="254" r="22" fill="#fff"/>
+    <path d="M34 254 l7 7 l14 -15" fill="none" stroke="#176b3a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="78" y="242" width="66" height="10" rx="5" fill="#fff"/>
+    <rect x="78" y="260" width="48" height="8" rx="4" fill="#d8f5e3"/>
+  </g>
+  <!-- Floor -->
+  <rect x="0" y="482" width="960" height="58" fill="#c9b69a"/>
+</svg>

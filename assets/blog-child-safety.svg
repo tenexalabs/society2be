@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Child safety in car-free housing society common areas">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff7e6"/>
+      <stop offset="100%" stop-color="#dff2f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <circle cx="820" cy="96" r="56" fill="#ffc247" opacity="0.7"/>
+  <!-- Mid-rise background towers -->
+  <rect x="60" y="88" width="130" height="240" rx="8" fill="#fff8ec" stroke="#d9a66b" stroke-width="3"/>
+  <rect x="220" y="54" width="150" height="274" rx="8" fill="#f7e2c1" stroke="#d9a66b" stroke-width="3"/>
+  <rect x="590" y="72" width="150" height="256" rx="8" fill="#fff8ec" stroke="#d9a66b" stroke-width="3"/>
+  <rect x="766" y="102" width="130" height="226" rx="8" fill="#f7e2c1" stroke="#d9a66b" stroke-width="3"/>
+  <g fill="#1f3a52" opacity="0.28">
+    <rect x="82" y="116" width="24" height="26" rx="2"/><rect x="136" y="116" width="24" height="26" rx="2"/>
+    <rect x="82" y="162" width="24" height="26" rx="2"/><rect x="136" y="162" width="24" height="26" rx="2"/>
+    <rect x="248" y="88" width="28" height="30" rx="2"/><rect x="312" y="88" width="28" height="30" rx="2"/>
+    <rect x="248" y="140" width="28" height="30" rx="2"/><rect x="312" y="140" width="28" height="30" rx="2"/>
+    <rect x="618" y="102" width="28" height="30" rx="2"/><rect x="684" y="102" width="28" height="30" rx="2"/>
+    <rect x="618" y="156" width="28" height="30" rx="2"/><rect x="684" y="156" width="28" height="30" rx="2"/>
+  </g>
+  <!-- Distant perimeter road (clearly separated) -->
+  <rect x="0" y="316" width="960" height="34" fill="#5e656b" opacity="0.35"/>
+  <line x1="0" y1="333" x2="960" y2="333" stroke="#fff" stroke-width="3" stroke-dasharray="18 14" opacity="0.7"/>
+  <!-- Soft green protective hedge barrier -->
+  <g fill="#176b3a">
+    <circle cx="40" cy="356" r="36"/><circle cx="105" cy="352" r="38"/><circle cx="170" cy="356" r="36"/>
+    <circle cx="240" cy="352" r="36"/><circle cx="310" cy="356" r="38"/><circle cx="385" cy="352" r="36"/>
+    <circle cx="460" cy="356" r="38"/><circle cx="535" cy="352" r="36"/><circle cx="610" cy="356" r="38"/>
+    <circle cx="685" cy="352" r="36"/><circle cx="760" cy="356" r="38"/><circle cx="835" cy="352" r="36"/>
+    <circle cx="910" cy="356" r="40"/>
+  </g>
+  <!-- Low rounded safety fence -->
+  <rect x="0" y="362" width="960" height="178" fill="#bfe3c4"/>
+  <rect x="90" y="388" width="780" height="130" rx="48" fill="#ffe7c2" stroke="#ff8a00" stroke-width="6"/>
+  <!-- Slide structure -->
+  <g>
+    <rect x="196" y="330" width="16" height="118" rx="4" fill="#8f1d14"/>
+    <rect x="268" y="330" width="16" height="118" rx="4" fill="#8f1d14"/>
+    <rect x="190" y="336" width="102" height="16" rx="5" fill="#1f3a52"/>
+    <path d="M278 352 Q 332 390 368 446 L 398 446 Q 354 378 290 342 Z" fill="#ff8a00"/>
+    <path d="M188 336 L146 446" stroke="#8f1d14" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <!-- Swing set -->
+  <g stroke="#1f3a52" stroke-width="8" stroke-linecap="round">
+    <line x1="470" y1="330" x2="650" y2="330"/>
+    <line x1="475" y1="330" x2="442" y2="450"/>
+    <line x1="645" y1="330" x2="678" y2="450"/>
+  </g>
+  <line x1="524" y1="330" x2="524" y2="414" stroke="#6f5b52" stroke-width="3"/>
+  <line x1="556" y1="330" x2="556" y2="414" stroke="#6f5b52" stroke-width="3"/>
+  <rect x="518" y="414" width="44" height="10" rx="5" fill="#8f1d14"/>
+  <!-- Happy children -->
+  <circle cx="384" cy="410" r="16" fill="#d9a074"/>
+  <path d="M366 472 L370 430 Q384 424 398 430 L402 472 Z" fill="#2c6e91"/>
+  <circle cx="436" cy="418" r="15" fill="#c6885c"/>
+  <path d="M418 476 L422 436 Q436 430 450 436 L454 476 Z" fill="#8f1d14"/>
+  <circle cx="412" cy="462" r="14" fill="#ff8a00"/>
+  <!-- Parents watching on shaded bench -->
+  <rect x="708" y="424" width="128" height="18" rx="6" fill="#8f1d14"/>
+  <rect x="716" y="442" width="10" height="28" fill="#1f3a52"/>
+  <rect x="818" y="442" width="10" height="28" fill="#1f3a52"/>
+  <circle cx="748" cy="368" r="19" fill="#c6885c"/>
+  <path d="M726 424 Q728 388 748 386 Q768 388 770 424 Z" fill="#ff8a00"/>
+  <circle cx="798" cy="372" r="18" fill="#d9a074"/>
+  <path d="M778 424 Q780 390 798 388 Q816 390 818 424 Z" fill="#1f3a52"/>
+  <!-- Safety shield emblem -->
+  <g transform="translate(454,54)">
+    <path d="M26 0 L52 10 V32 C52 48 40 60 26 66 C12 60 0 48 0 32 V10 Z" fill="#176b3a" stroke="#fff" stroke-width="4"/>
+    <path d="M14 33 l8 8 l16 -17" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
