@@ -398,6 +398,11 @@ h3 {
   gap: 1rem;
 }
 
+.blog-index-grid .blog-card {
+  min-width: 0;
+  flex: initial;
+}
+
 @media (max-width: 800px) {
   .blog-index-grid {
     grid-template-columns: 1fr;
@@ -801,13 +806,224 @@ h3 {
   text-decoration: underline;
 }
 
+/* Deep-dive Manifesto Article Styles */
+.diagram-figure {
+  margin: 1.25rem 0;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 8px 22px rgba(93, 47, 11, 0.08);
+}
+
+.diagram-figure svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.diagram-figure figcaption {
+  margin-top: 0.7rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.diagram-title {
+  margin: 0 0 0.75rem;
+  color: var(--deep-red);
+  font-size: 1rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.roadmap-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.roadmap-step {
+  padding: 0.95rem;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--saffron);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.roadmap-step .step-tag {
+  display: inline-block;
+  margin-bottom: 0.35rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  background: #fff2dd;
+  color: var(--deep-red);
+  font-size: 0.78rem;
+  font-weight: 900;
+}
+
+.roadmap-step h3 {
+  margin: 0.25rem 0 0.35rem;
+  font-size: 1rem;
+  color: var(--ink);
+}
+
+.roadmap-step p {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+.compare-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.compare-card {
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--danger);
+  border-radius: 8px;
+  background: #fffaf9;
+}
+
+.compare-card.good {
+  border-top-color: var(--success);
+  background: #f6fcf8;
+}
+
+.compare-card h3 {
+  margin: 0 0 0.5rem;
+  color: var(--danger);
+}
+
+.compare-card.good h3 {
+  color: var(--success);
+}
+
+.compare-card ul {
+  margin: 0;
+  padding-left: 1.15rem;
+}
+
+.compare-card li {
+  font-size: 0.96rem;
+  margin-bottom: 0.3rem;
+}
+
+.callout-box {
+  margin: 1.1rem 0;
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--deep-red);
+  border-radius: 8px;
+  background: #fff5e3;
+}
+
+.callout-box strong {
+  color: var(--deep-red);
+}
+
+.callout-box p {
+  margin: 0.35rem 0 0;
+  font-size: 0.98rem;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin: 1rem 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.matrix-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.matrix-table th,
+.matrix-table td {
+  padding: 0.7rem 0.9rem;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.matrix-table th {
+  background: #fff2dd;
+  color: var(--deep-red);
+  font-weight: 900;
+}
+
+.matrix-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.faq-list {
+  display: grid;
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.faq-item {
+  padding: 0.95rem 1.1rem;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--saffron);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.faq-item h3 {
+  margin: 0 0 0.35rem;
+  color: var(--deep-red);
+  font-size: 1.02rem;
+}
+
+.faq-item p {
+  margin: 0;
+  font-size: 0.96rem;
+}
+
+.manifesto-card-link {
+  display: inline-block;
+  margin-top: 0.65rem;
+  color: var(--deep-red);
+  font-size: 0.94rem;
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.manifesto-card-link:hover,
+.manifesto-card-link:focus-visible {
+  text-decoration: underline;
+}
+
+@media (max-width: 860px) {
+  .roadmap-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 760px) {
-  .bilingual-grid {
+  .bilingual-grid,
+  .compare-grid {
     grid-template-columns: 1fr;
   }
 
   .pillars-strip {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .roadmap-grid {
+    grid-template-columns: 1fr;
   }
 }
 
